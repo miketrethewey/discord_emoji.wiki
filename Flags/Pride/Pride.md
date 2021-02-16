@@ -16,4 +16,4 @@
 |![Transmasculine](../raw/master/flags/pride/transmasc_flag.png)|Transmasculine
 |![Transneutral](../raw/master/flags/pride/transneu_flag.png)|Transneutral
 
-* [Templates](Pride Templates)
+* [Pride Templates](Templates)
