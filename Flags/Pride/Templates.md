@@ -9,5 +9,3 @@
 |![Deminonbinary](../raw/master/flags/pride/demienby_flag.png)|Deminonbinary|7 bars
 |![Transfeminine](../raw/master/flags/pride/transfemm_flag.png)|Transfeminine|9 bars
 |![Demisexual](../raw/master/flags/pride/demi_flag.png)|Demisexual|Demi
-
-* [Templates](Pride Templates)
