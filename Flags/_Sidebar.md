@@ -1,3 +1,3 @@
-# Flags
+# [Flags](Flags)
 
 * [Pride](Pride)
