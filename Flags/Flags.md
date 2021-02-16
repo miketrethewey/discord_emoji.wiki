@@ -1,1 +1,1 @@
-[[Pride|Flags/Pride]]
+* [Pride](Pride)
