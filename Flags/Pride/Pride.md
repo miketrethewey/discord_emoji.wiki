@@ -12,6 +12,7 @@
 |![Nonbinary](../raw/master/flags/pride/enby_flag.png)|Nonbinary
 |![Graysexual](../raw/master/flags/pride/grayace_flag.png)|Graysexual
 |![Pansexual](../raw/master/flags/pride/pan_flag.png)|Pansexual
+|![Pansexual](../raw/master/flags/pride/progress_flag.png)|[Progress by Daniel Quasar](https://quasar.digital/)
 |![Transfeminine](../raw/master/flags/pride/transfemm_flag.png)|Transfeminine
 |![Transmasculine](../raw/master/flags/pride/transmasc_flag.png)|Transmasculine
 |![Transneutral](../raw/master/flags/pride/transneu_flag.png)|Transneutral
